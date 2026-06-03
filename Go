@@ -1,0 +1,37 @@
+package main
+
+import (
+	"fmt"
+	"math/rand"
+	"strings"
+	"time"
+)
+
+type Quote struct {
+	Text   string
+	Author string
+}
+
+func main() {
+	rand.Seed(time.Now().UnixNano())
+
+	quotes := []Quote{
+		{"The only limit is your mind.", "Anonymous"},
+		{"Code is poetry.", "Unknown"},
+		{"Simplicity is the soul of efficiency.", "Austin Freeman"},
+		{"First, solve the problem. Then, write the code.", "John Johnson"},
+		{"Make it work, make it right, make it fast.", "Kent Beck"},
+		{"The quieter you become, the more you are able to hear.", "Ram Dass"},
+		{"Dream big. Start small. Act now.", "Robin Sharma"},
+		{"It does not matter how slowly you go as long as you do not stop.", "Confucius"},
+		{"Keep calm and commit.", "Git user"},
+		{"Talk is cheap. Show me the code.", "Linus Torvalds"},
+	}
+
+	idx := rand.Intn(len(quotes))
+	q := quotes[idx]
+
+	fmt.Println("\n" + strings.Repeat("=", 50))
+	fmt.Printf("💡 \"%s\" — %s\n", q.Text, q.Author)
+	fmt.Println(strings.Repeat("=", 50) + "\n")
+}
