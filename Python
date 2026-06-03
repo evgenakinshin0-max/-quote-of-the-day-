@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Quote of the Day — Python version"""
+
+import random
+
+QUOTES = [
+    ("The only limit is your mind.", "Anonymous"),
+    ("Code is poetry.", "Unknown"),
+    ("Simplicity is the soul of efficiency.", "Austin Freeman"),
+    ("First, solve the problem. Then, write the code.", "John Johnson"),
+    ("Make it work, make it right, make it fast.", "Kent Beck"),
+    ("The quieter you become, the more you are able to hear.", "Ram Dass"),
+    ("Dream big. Start small. Act now.", "Robin Sharma"),
+    ("It does not matter how slowly you go as long as you do not stop.", "Confucius"),
+    ("Keep calm and commit.", "Git user"),
+    ("Talk is cheap. Show me the code.", "Linus Torvalds"),
+]
+
+def get_random_quote():
+    quote, author = random.choice(QUOTES)
+    return f'💡 "{quote}" — {author}'
+
+def main():
+    print("\n" + "="*50)
+    print(get_random_quote())
+    print("="*50 + "\n")
+
+if __name__ == "__main__":
+    main()
