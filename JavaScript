@@ -1,0 +1,29 @@
+#!/usr/bin/env node
+/* Quote of the Day — Node.js version */
+
+const quotes = [
+    { text: "The only limit is your mind.", author: "Anonymous" },
+    { text: "Code is poetry.", author: "Unknown" },
+    { text: "Simplicity is the soul of efficiency.", author: "Austin Freeman" },
+    { text: "First, solve the problem. Then, write the code.", author: "John Johnson" },
+    { text: "Make it work, make it right, make it fast.", author: "Kent Beck" },
+    { text: "The quieter you become, the more you are able to hear.", author: "Ram Dass" },
+    { text: "Dream big. Start small. Act now.", author: "Robin Sharma" },
+    { text: "It does not matter how slowly you go as long as you do not stop.", author: "Confucius" },
+    { text: "Keep calm and commit.", author: "Git user" },
+    { text: "Talk is cheap. Show me the code.", author: "Linus Torvalds" }
+];
+
+function getRandomQuote() {
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    const q = quotes[randomIndex];
+    return `💡 "${q.text}" — ${q.author}`;
+}
+
+function main() {
+    console.log("\n" + "=".repeat(50));
+    console.log(getRandomQuote());
+    console.log("=".repeat(50) + "\n");
+}
+
+main();
